@@ -1,6 +1,6 @@
 using System.Numerics;
 
-int _amountOfSquares = amountOfSquares(File.ReadAllLines("Input.txt"));
+int _amountOfSquares = amountOfSquares(File.ReadAllLines("PracticeInput.txt"));
 Console.WriteLine(_amountOfSquares.ToString());
 
 
